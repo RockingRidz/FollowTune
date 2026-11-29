@@ -1,17 +1,18 @@
-Item,Qty,Supplier,Cost/item,Total Cost,link,Description,Unit Price INR
-"NeuroFLY 12V 1200mAh Li-ion pack with BMS",1,"Robocraze",$3.98,$3.98,https://robocraze.com/products/neurofly-12v-1200mah-3s1p-18650-rechargeable-li-ion-battery-pack-with-bms,"Robot motor and controller power",370
-"PATOYS 4.8V 1000mAh Ni-Cd 4-cell pack",1,"PATOYS",$3.75,$3.75,https://www.patoys.in/products/patoys-1000mah-4-8v-battery-4-cell-pack-cl-ni-cd-aa,"Ripstik beacon power; listing was sold out when checked",349
-"2WD acrylic smart robot car chassis kit with motors and wheels",1,"Robocraze",$3.06,$3.06,https://robocraze.com/products/2wd-two-wheel-drive-diy-kit-a-smart-robot-car-with-chassis,"Chassis and two drive motors; no separate motor charge",285
-"LM393 LDR light sensor module with AO and DO",1,"Robocraze",$0.34,$0.34,https://robocraze.com/products/lm393-photosensitive-ldr-light-dependent-control-sensor-module,"Laser center-lock sensing",32
-"5mm IR emitter and receiver pair",3,"Robocraze",$0.16,$0.48,https://robocraze.com/products/5mm-ir-transmitter-receiver-pair,"Three 940nm emitter positions on beacon; receiver halves are unused spares",15
-"Arduino Nano R3 ATmega328P CH340",1,"Robocraze",$2.40,$2.40,https://robocraze.com/products/nano-development-board-compatible-with-arduino,"Robot controller",223
-"NE555 timer IC DIP-8",1,"Robocraze",$0.11,$0.11,https://robocraze.com/products/555-timer-ic,"Beacon oscillator",10
-"1.5 inch 4 ohm 3W speaker",1,"MaDDy Electronics",$0.96,$0.96,https://maddyelectronics.com/product/1-5-inch-4-ohm-3w-neodymium-magnetic-speaker-woofer/,"Robot audio output",89
-"5V stereo Bluetooth speaker amplifier module",1,"MaDDy Electronics",$1.06,$1.06,https://maddyelectronics.com/product/5v-dual-digital-bluetooth-speaker-module-stereo-audio-amplifier-board/,"Bluetooth audio receiver and speaker amplifier",99
-"L9110S dual DC motor driver board",1,"Robocraze",$0.62,$0.62,https://robocraze.com/products/l9110s-h-bridge-stepper-motor-dual-dc-driver-controller-module-for-arduino,"Two drive motor channels",58
-"38kHz infrared receiver module 1838",3,"Robu",$0.31,$0.93,https://robu.in/product/infrared-receiver-module-arduino/,"Three tracking receiver positions on robot",29
-"5V red laser module",1,"Robocraze",$0.45,$0.45,https://robocraze.com/products/laser-module,"Ripstik center-lock beam",42
-"TowerPro SG90 9g servo",1,"Robocraze",$1.02,$1.02,https://robocraze.com/products/sg90-micro-servo-motor,"Pans ultrasonic sensor",95
-"HC-SR04 ultrasonic distance sensor",1,"Robocraze",$0.74,$0.74,https://robocraze.com/products/hc-sr-04-ultrasonic-sensor,"Obstacle sensing",69
-"Vero board 3x4 inch perfboard",1,"Robocraze",$0.30,$0.30,https://robocraze.com/products/vero-board-3-x4,"Beacon circuit prototyping",28
-"220 ohm 1/4W resistors pack of 10",1,"Rytronics",$0.06,$0.06,https://www.rytronics.in/product/220-ohm-resistor-1-4-watt-pack-of-10pcs/,"Three current-limiting resistors for IR LEDs; ten in purchased pack",5.6
+Item,Qty,Supplier,Cost/item,Total Cost,link
+NeuroFLY 12V 1200mAh Li-ion pack with BMS,1,Robocraze,$3.98,$3.98,https://robocraze.com/products/neurofly-12v-1200mah-3s1p-18650-rechargeable-li-ion-battery-pack-with-bms
+PATOYS 4.8V 1000mAh Ni-Cd 4-cell pack,1,PATOYS,$3.75,$3.75,https://www.patoys.in/products/patoys-1000mah-4-8v-battery-4-cell-pack-cl-ni-cd-aa
+2WD acrylic smart robot car chassis kit with motors and wheels,1,Robocraze,$3.06,$3.06,https://robocraze.com/products/2wd-two-wheel-drive-diy-kit-a-smart-robot-car-with-chassis
+LM393 LDR light sensor module with AO and DO,1,Robocraze,$0.34,$0.34,https://robocraze.com/products/lm393-photosensitive-ldr-light-dependent-control-sensor-module
+5mm IR emitter and receiver pair,3,Robocraze,$0.16,$0.48,https://robocraze.com/products/5mm-ir-transmitter-receiver-pair
+Arduino Nano R3 ATmega328P CH340,1,Robocraze,$2.40,$2.40,https://robocraze.com/products/nano-development-board-compatible-with-arduino
+NE555 timer IC DIP-8,1,Robocraze,$0.11,$0.11,https://robocraze.com/products/555-timer-ic
+1.5 inch 4 ohm 3W speaker,1,MaDDy Electronics,$0.96,$0.96,https://maddyelectronics.com/product/1-5-inch-4-ohm-3w-neodymium-magnetic-speaker-woofer/
+5V stereo Bluetooth speaker amplifier module,1,MaDDy Electronics,$1.06,$1.06,https://maddyelectronics.com/product/5v-dual-digital-bluetooth-speaker-module-stereo-audio-amplifier-board/
+L9110S dual DC motor driver board,1,Robocraze,$0.62,$0.62,https://robocraze.com/products/l9110s-h-bridge-stepper-motor-dual-dc-driver-controller-module-for-arduino
+38kHz infrared receiver module 1838,3,Robu,$0.31,$0.93,https://robu.in/product/infrared-receiver-module-arduino/
+5V red laser module,1,Robocraze,$0.45,$0.45,https://robocraze.com/products/laser-module
+TowerPro SG90 9g servo,1,Robocraze,$1.02,$1.02,https://robocraze.com/products/sg90-micro-servo-motor
+HC-SR04 ultrasonic distance sensor,1,Robocraze,$0.74,$0.74,https://robocraze.com/products/hc-sr-04-ultrasonic-sensor
+Vero board 3x4 inch perfboard,1,Robocraze,$0.30,$0.30,https://robocraze.com/products/vero-board-3-x4
+220 ohm 1/4W resistors pack of 10,1,Rytronics,$0.06,$0.06,https://www.rytronics.in/product/220-ohm-resistor-1-4-watt-pack-of-10pcs/
+Estimated total shipping,1,,,$0.00,
