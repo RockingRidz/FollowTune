@@ -48,7 +48,7 @@ FollowTune is an autonomous mobile tracking platform designed to follow a rider 
 ## Design files and wiring
 
 - [Editable Onshape CAD model](https://cad.onshape.com/documents/92516f863198c0a8dbf18a76/w/024fea320) (the STEP is an export).
-- [PCB and electronics parts inventory](pcb/README.md), [pinout plan](pinouts.md), and [wiring schematic image](pcb/schematic.svg). The SVG is an editable diagram.
+- [PCB and electronics parts inventory](pcb/README.md), [pinout plan](pcb/pinouts.md), and [wiring schematic image](pcb/schematic.svg). The SVG is an editable diagram.
 - This is a design draft. The existing no.circ is a blank placeholder, and the 555 timing network, audio input path, and power wiring need validation before assembly. The LM2596 must be adjusted and measured at 5 V before connecting modules.
 
 ## Bill of materials
